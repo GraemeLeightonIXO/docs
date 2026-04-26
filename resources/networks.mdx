@@ -1,0 +1,61 @@
+---
+title: "Networks"
+description: "Mainnet, Testnet, and DevNet — the three environments digihub.li runs on."
+icon: "network-wired"
+---
+
+digihub.li runs on three environments backed by separate IXO chain instances. As a member, you operate on Mainnet by default — there is nothing to configure. As a service provider, you typically build on DevNet, validate on Testnet, and promote to Mainnet.
+
+## Environments at a glance
+
+| Network | Purpose | URL |
+| :-- | :-- | :-- |
+| **Mainnet** | The live platform for members | [digihub.impacts.exchange](https://digihub.impacts.exchange/marketplace) |
+| **Testnet** | Pre-production validation | [test.portal.qi.space](https://test.portal.qi.space/marketplace) |
+| **DevNet** | Active development and testing | [dev.portal.qi.space](https://dev.portal.qi.space/workspace) |
+
+Each network has its own chain instance. **Accounts are network-specific** — a Mainnet account does not carry over to DevNet. A separate account is created for each network you operate on.
+
+## For members
+
+You don't need to think about networks. When you sign up at [digihub.impacts.exchange](https://digihub.impacts.exchange/marketplace), your account, passkey, and Data Vault is created on Mainnet. All the services you'll use, all the Domains you'll join, and all the credentials you'll hold live on Mainnet.
+
+If you ever see a banner indicating "DevNet" or "Testnet" at the top of a digihub.li portal, you've landed on a non-production environment. Go back to [digihub.impacts.exchange](https://digihub.impacts.exchange/marketplace) for the live platform.
+
+## For service providers
+
+If you're building services for the marketplace, you'll work across networks during development:
+
+<CardGroup cols={2}>
+  <Card title="DevNet" icon="hammer">
+    Build and test new oracles or agents here without affecting members. Iterate freely.
+  </Card>
+  <Card title="Testnet" icon="vial">
+    Run pre-production validation when stability matters but you don't want Mainnet effects.
+  </Card>
+  <Card title="Mainnet" icon="rocket">
+    Promote services here only when they are ready for member use and have been credentialed.
+  </Card>
+  <Card title="Local dev" icon="laptop-code">
+    Run components against local mocks before going to DevNet for the full network experience.
+  </Card>
+</CardGroup>
+
+### Switching networks during development
+
+Provider tooling (the [qiforge-cli](https://github.com/ixoworld/qiforge-cli) and IXO SDKs) targets one network at a time. To work on a different network you create a separate account on that network and configure your CLI accordingly.
+
+A common error message — *"signing key and CLI are not on the same network"* — means your active account is on a different network than the one your CLI is targeting. Either switch the CLI target, or use an account that exists on the right network.
+
+For the operational details — including the network-switch flow used by some provider tools — see the IXO documentation under [docs.ixo.world](https://docs.ixo.world/introduction).
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Account and passkeys" icon="key" href="/members/account-and-passkeys">
+    How members sign in (Mainnet, automatic).
+  </Card>
+  <Card title="Hosting models" icon="server" href="/providers/hosting-models">
+    Where services run and who operates the infrastructure.
+  </Card>
+</Columns>

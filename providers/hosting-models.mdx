@@ -1,0 +1,62 @@
+---
+title: "Hosting models"
+description: "Where your oracle runs — and who is responsible for what."
+icon: "server"
+---
+
+Service providers can choose how their oracle is hosted. The choice affects operational responsibility, cost, sovereignty, and time-to-launch.
+
+## Options
+
+<CardGroup cols={2}>
+  <Card title="Self-hosted" icon="house">
+    You operate the infrastructure end-to-end. You bill members directly. You own scaling, uptime, and updates.
+  </Card>
+  <Card title="IXO-hosted" icon="cloud">
+    IXO operates infrastructure on your behalf as a hosted-service offering. You focus on the oracle logic; IXO handles ops.
+  </Card>
+  <Card title="digihub.li-hosted" icon="building">
+    digihub.li-operated hosting for selected services — typically platform-critical or initial reference implementations.
+  </Card>
+  <Card title="Local development hosting" icon="laptop-code">
+    Short-term hosting for development and demonstration, before promotion to a production model.
+  </Card>
+</CardGroup>
+
+## Comparison
+
+| Concern | Self-hosted | IXO-hosted | digihub.li-hosted |
+| :-- | :-- | :-- | :-- |
+| Time to launch | Longest | Fastest | Case-by-case |
+| Operational ownership | You | IXO | digihub.li |
+| Sovereignty over execution | Highest | Mediated | Mediated |
+| Cost model | You set | Hosted-service fees | Platform-funded or shared |
+| Suitable for | Specialised, regulated, or differentiated services | Standard oracles, fast launches | Platform infrastructure, first reference services |
+
+## Choosing a model
+
+A few signals to help you decide:
+
+- **Pick self-hosted** if your oracle handles regulated data, has strong sovereignty requirements, or is a competitive differentiator you want full control over.
+- **Pick IXO-hosted** if your value is in the oracle's logic and you want to ship fast without standing up infrastructure.
+- **Pick digihub.li-hosted** for platform-critical or initial-reference services, in coordination with the platform team.
+- **Use local-dev hosting** to validate before committing to a production model.
+
+## Sovereignty and data residency
+
+For European members, data residency in the EEA is often a hard requirement. All hosting options on digihub.li default to EEA-hosted infrastructure for member data. Self-hosters are responsible for their own residency choices and disclosures.
+
+## Operational hand-offs
+
+If you start IXO-hosted and later move to self-hosted (or vice versa), the platform supports the transition: your oracle's DID, marketplace listing, and historical claims are preserved. You re-point the runtime; everything else stays.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Become a provider" icon="rocket" href="/providers/become-a-provider">
+    The end-to-end journey.
+  </Card>
+  <Card title="Procurement and payments" icon="coins" href="/providers/procurement-and-payments">
+    How members pay for your service regardless of hosting model.
+  </Card>
+</Columns>

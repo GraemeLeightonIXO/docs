@@ -1,0 +1,213 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "digihub.li",
+  "description": "The Liechtenstein digital innovation hub for sovereign European ecosystems. Run your business operations in a member-owned platform — enabled by IXO infrastructure.",
+  "colors": {
+    "primary": "#64B9AF",
+    "light": "#7AF0FE",
+    "dark": "#54575A"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Welcome",
+            "pages": [
+              "index",
+              "overview/what-is-digihub",
+              "overview/case-studies"
+            ]
+          },
+          {
+            "group": "How it works",
+            "pages": [
+              "overview/sovereign-ecosystems",
+              "overview/platform-architecture",
+              "overview/powered-by-ixo"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "For Members",
+        "groups": [
+          {
+            "group": "Get started",
+            "pages": [
+              "members/quickstart",
+              "members/get-started",
+              "members/account-and-passkeys",
+              "members/business-continuity",
+              "members/organisation-domains"
+            ]
+          },
+          {
+            "group": "Working on the platform",
+            "pages": [
+              "members/services/companion",
+              "members/services/community-rooms",
+              "members/services/data-vault",
+              "members/services/digital-maturity-assessment",
+              "members/services/oracles-and-agents"
+            ]
+          },
+          {
+            "group": "Trust and governance",
+            "pages": [
+              "members/credentials",
+              "members/governance-and-flows",
+              "members/eu-sovereignty"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "For Service Providers",
+        "groups": [
+          {
+            "group": "Offering services",
+            "pages": [
+              "providers/become-a-provider",
+              "providers/services-catalogue",
+              "providers/publishing"
+            ]
+          },
+          {
+            "group": "Building",
+            "pages": [
+              "providers/agent-skills",
+              "providers/oracle-creator",
+              "providers/hosting-models"
+            ]
+          },
+          {
+            "group": "Compliance and commercials",
+            "pages": [
+              "providers/credentialing-and-compliance",
+              "providers/procurement-and-payments"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Pricing & Support",
+        "groups": [
+          {
+            "group": "Commercial",
+            "pages": [
+              "support/pricing",
+              "support/support"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "support/faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Reference",
+            "pages": [
+              "resources/glossary",
+              "resources/networks",
+              "resources/ixo-ecosystem",
+              "resources/liechtenstein-ecosystem"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Pricing",
+          "href": "/support/pricing",
+          "icon": "tag"
+        },
+        {
+          "anchor": "Support",
+          "href": "/support/support",
+          "icon": "headset"
+        },
+        {
+          "anchor": "Marketplace",
+          "href": "https://digihub.impacts.exchange/marketplace",
+          "icon": "store"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/support/support"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Open the platform",
+      "href": "https://digihub.impacts.exchange/marketplace"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude",
+      "perplexity"
+    ]
+  },
+  "footer": {
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/digihubli/"
+    },
+    "links": [
+      {
+        "header": "Platform",
+        "items": [
+          { "label": "Open the platform", "href": "https://digihub.impacts.exchange/marketplace" },
+          { "label": "Pricing", "href": "/support/pricing" },
+          { "label": "Case studies", "href": "/overview/case-studies" }
+        ]
+      },
+      {
+        "header": "Members",
+        "items": [
+          { "label": "Quickstart", "href": "/members/quickstart" },
+          { "label": "FAQ", "href": "/support/faq" },
+          { "label": "Support", "href": "/support/support" }
+        ]
+      },
+      {
+        "header": "Built on IXO",
+        "items": [
+          { "label": "IXO Documentation", "href": "https://docs.ixo.world/introduction" },
+          { "label": "IXO GitHub", "href": "https://github.com/ixoworld" }
+        ]
+      },
+      {
+        "header": "Legal",
+        "items": [
+          { "label": "Imprint", "href": "/support/support#imprint" },
+          { "label": "Privacy", "href": "/support/support#privacy" },
+          { "label": "Terms", "href": "/support/support#terms" }
+        ]
+      }
+    ]
+  }
+}

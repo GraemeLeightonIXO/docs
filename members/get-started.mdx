@@ -1,0 +1,170 @@
+---
+title: "Get started"
+description: "Sign up with a passkey, secure your recovery words, and set up your Data Vault."
+icon: "user-plus"
+---
+
+This is the full walkthrough — about thirty minutes including reading. If you'd rather move fast, the [Quickstart](/members/quickstart) is a checklist version.
+
+## What you'll need
+
+- A device that supports passkeys — any modern phone, laptop, or hardware key.
+- An email address for notifications.
+- A safe place to record your **recovery words**.
+
+## Step 1 — Open the platform
+
+<Card
+  title="Open digihub.li"
+  icon="arrow-up-right-from-square"
+  href="https://digihub.impacts.exchange/marketplace"
+  horizontal
+>
+  digihub.impacts.exchange — the live platform.
+</Card>
+
+## Step 2 — Sign up with a passkey
+
+digihub.li uses **passkeys** as the only sign-up and sign-in method. Passkeys are the modern replacement for passwords: they are bound to your device, can't be phished, and work seamlessly across the platform.
+
+<Steps>
+  <Step title="Choose 'Sign up with passkey'">
+    On the welcome screen, select **Sign up with passkey**. There is no username/password option — passkeys are the only path in.
+  </Step>
+  <Step title="Approve on your device">
+    Your device prompts you to create a passkey. Approve with your usual unlock — Face ID, Touch ID, fingerprint, Windows Hello, or your device PIN.
+  </Step>
+  <Step title="Done">
+    You're signed in. Your account is created and your Data Vault is ready.
+  </Step>
+</Steps>
+
+### Why passkeys
+
+Passkeys are the same technology Apple, Google, and Microsoft already use. Nothing to remember, nothing for an attacker to steal from a database, and a passkey only works on the real digihub.li site so phishing pages can't trick it. If your platform's keychain syncs your passkeys (iCloud, Google Password Manager, Windows Hello, 1Password), you can sign in seamlessly from any of your devices.
+
+If you prefer higher assurance — for example because you operate a Domain that handles regulated activity — you can register a hardware key (YubiKey, SoloKey, Nitrokey) as your passkey. See [Account and passkeys](/members/account-and-passkeys).
+
+## Step 3 — Save your recovery words
+
+Right after you sign up, digihub.li shows you a list of **recovery words** (a 12 or 24-word phrase). These words are your master backup. Save them safely once and you may never need them.
+
+<Note>
+  This is the most important five minutes of the sign-up process. Don't skip it. The good news: this is the same well-understood pattern used by online banking key cards and modern password managers — it's not new and not unusual.
+</Note>
+
+### How to save them safely
+
+<CardGroup cols={2}>
+  <Card title="Write them down on paper" icon="pen-to-square">
+    Pen and paper, in the order shown. Store somewhere fire-safe and water-safe — a home safe, a deposit box, a sealed envelope with your important documents.
+  </Card>
+  <Card title="Make a second copy" icon="copy">
+    Keep a second copy in a different physical location. If one is destroyed (fire, flood, theft), the other survives.
+  </Card>
+  <Card title="Use a metal backup for valuable accounts" icon="shield">
+    For high-value Domains, engrave the words onto a metal backup plate. They survive fire, flood, and time.
+  </Card>
+  <Card title="Never store them digitally" icon="circle-xmark">
+    No screenshots, no photos, no cloud notes, no email. Digital copies leak.
+  </Card>
+</CardGroup>
+
+### What to never do
+
+- **Never type the phrase into a website** — digihub.li will never ask you to enter your recovery phrase into a webpage.
+- **Never share it** — not over email, chat, phone, or screen-share. No legitimate support person will ever ask.
+- **Never photograph it** — phone photos sync to clouds. Clouds get breached.
+
+### When you'll actually use it
+
+Almost never — this is the point. You sign in day-to-day with your passkey. The recovery phrase is for the rare cases where you lose every device you've registered, or you're moving to a fresh device that can't sync your passkeys. In those cases, you choose **Restore account**, enter the phrase, and bind a new passkey.
+
+### What about my company — what if a colleague is unreachable?
+
+Good question, and an important one. Your **personal account** is yours. Your **Organisation Domain** belongs to your organisation and should be set up so it isn't tied to a single person. The pattern — multiple owners, recovery quorums, an annual continuity check — is described on a dedicated page:
+
+<Card title="Business continuity for your Organisation Domain" icon="shield-check" href="/members/business-continuity" horizontal>
+  Set up your Domain so a lost phone or an unreachable colleague never becomes an existential moment.
+</Card>
+
+## Step 4 — Your Data Vault
+
+Once you're signed up, digihub.li provisions you a **Data Vault** — your own encrypted storage on the platform. Files, credentials, secrets, and service outputs all live here.
+
+### What's in your Vault
+
+<CardGroup cols={2}>
+  <Card title="Your credentials" icon="badge-check">
+    Verifiable credentials issued to you — qualifications, memberships, attestations.
+  </Card>
+  <Card title="Your documents" icon="file">
+    Files you upload, reports generated by services on your behalf, anything you want to keep on the platform.
+  </Card>
+  <Card title="Your service data" icon="database">
+    Inputs and outputs from services you've used — your DMA results, your draft documents, your conversations.
+  </Card>
+  <Card title="Your secrets" icon="key">
+    API keys and tokens you connect to agents (for example, to authorise a social-media agent to post on your behalf).
+  </Card>
+</CardGroup>
+
+### How private it actually is
+
+The Data Vault is encrypted at rest with keys derived from your account. **The platform operator cannot read what's inside it.** This is a hard architectural property, not a policy promise.
+
+| Question | Answer |
+| :-- | :-- |
+| Can digihub.li staff read my files? | No. Encryption keys aren't held by the operator. |
+| Can a service I enable read my files? | Only specific items you authorise it to read, only for the purpose declared. |
+| Is access logged? | Yes. Every grant and access event is recorded in your audit trail. |
+| Can I revoke a service's access? | Yes, at any time. |
+| What happens if I delete my account? | Your store is erased. Public claims you signed remain verifiable independently. |
+
+### How services interact with your Vault
+
+Services on digihub.li never get blanket access to your data. When a service needs something, it asks for a specific item, for a specific purpose, for a specific time window. You see the request, approve or decline, and can revoke access at any time. Every exchange is logged in your audit trail.
+
+### Your Domain has its own Vault
+
+Once you create an Organisation Domain, the Domain has its own Data Vault — separate from your personal one. Domain members with appropriate roles can access the Domain's Vault; your personal data stays personal. See [Data Vault](/members/services/data-vault) for the full reference.
+
+## Step 5 — Set up your account and Domain
+
+Once you're signed in:
+
+- **Your personal profile** is your individual identity on the platform.
+- **Your Organisation Domain** (or Domains) represent organisations you act for. Most members create or join at least one Domain.
+
+If your organisation is being onboarded by digihub.li or a partner, your Domain may already exist. Check the [marketplace](https://digihub.impacts.exchange/marketplace) — your organisation will appear if it has been added.
+
+To create a Domain, open **Companion** and ask: *"Help me create an Organisation Domain for my company."* Companion walks you through the fields. See [Organisation Domains](/members/organisation-domains) for the full reference.
+
+## Step 6 — Enable services
+
+From the marketplace you can enable services for your account or your Domain. Most members start with:
+
+- **Companion** — your built-in guide and assistant. See [Companion](/members/services/companion).
+- **Community Rooms** — encrypted chat, voice, and video. See [Community Rooms](/members/services/community-rooms).
+- **Digital Maturity Assessment** — free for SMEs in the EDIH programme. See [DMA](/members/services/digital-maturity-assessment).
+
+The full list is in the [marketplace](https://digihub.impacts.exchange/marketplace).
+
+## Step 7 — Where to go next
+
+<CardGroup cols={2}>
+  <Card title="Account and passkeys" icon="key" href="/members/account-and-passkeys">
+    Manage your passkeys, recovery phrase, and devices.
+  </Card>
+  <Card title="Business continuity" icon="shield-check" href="/members/business-continuity">
+    Multi-owner Domains and continuity patterns for your organisation.
+  </Card>
+  <Card title="Organisation Domains" icon="building" href="/members/organisation-domains">
+    Set up your organisation or community workspace.
+  </Card>
+  <Card title="Pricing" icon="tag" href="/support/pricing">
+    What it costs.
+  </Card>
+</CardGroup>
+
+Need a person? See [Support](/support/support).

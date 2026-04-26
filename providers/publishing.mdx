@@ -1,0 +1,84 @@
+---
+title: "Publishing"
+description: "Submit your service to the marketplace and go live."
+icon: "upload"
+---
+
+Publishing is the final step in the [provider journey](/providers/become-a-provider). This page walks through the mechanics of submitting your credentialed service to the digihub.li marketplace.
+
+## Pre-flight checklist
+
+Before you submit, confirm you have:
+
+- [x] A working oracle/agent deployed on **DevNet** and tested.
+- [x] A **service DID** (entity DID for the oracle itself).
+- [x] **Signed outputs** flowing into the IXO Graph.
+- [x] A **marketplace listing** drafted: name, description, category, audience, pricing.
+- [x] **Compliance attestations** ready (GDPR, AI Act class, sector-specific where applicable).
+- [x] Your **hosting model** decided (see [Hosting models](/providers/hosting-models)).
+- [x] **Procurement settings** configured: pricing model, settlement preference.
+
+## Submission
+
+Submission is a flow on your provider Domain:
+
+<Steps>
+  <Step title="Open the publishing flow">
+    From your Domain, open the **Publish service** flow. It walks you through the listing, scope declaration, and compliance attachment.
+  </Step>
+  <Step title="Attach the credentialing pack">
+    Upload or link the documentation needed for credentialing — see [Credentialing and compliance](/providers/credentialing-and-compliance) for what's required at each level.
+  </Step>
+  <Step title="Submit for review">
+    Submit. The platform team reviews your service, runs the credentialing check, and either approves or requests changes.
+  </Step>
+  <Step title="Promote">
+    On approval, the service is promoted from DevNet → Testnet → Mainnet. You get a credentialing credential issued to your service's DID.
+  </Step>
+  <Step title="Go live">
+    The service appears in the marketplace. Members can discover, enable, and engage it.
+  </Step>
+</Steps>
+
+## Listing fields
+
+| Field | Notes |
+| :-- | :-- |
+| **Name** | The service name. Be specific. |
+| **Tagline** | One-line description for the marketplace card. |
+| **Description** | Longer-form description for the detail page. |
+| **Category** | Where it appears in the catalogue. |
+| **Audience** | SME / public sector / foundation / regulated. |
+| **Compliance class** | Light, full, regulated category. |
+| **Pricing model** | Per-call, per-task, subscription, performance, mixed. |
+| **Hosting model** | Self-hosted, IXO-hosted, digihub.li-hosted. |
+| **Sample outputs** | Optional but strongly recommended. |
+| **Documentation** | Link to your own docs, if any. |
+
+## After going live
+
+Once live, you have a few ongoing responsibilities:
+
+- **Monitor.** Watch usage, errors, and member feedback.
+- **Iterate.** Service updates that don't change scope can be deployed without re-credentialing.
+- **Re-credential** when scope changes materially or the credential expires.
+- **Respond** to member queries and disputes through the platform's communication channels.
+
+## Removing a service
+
+If you need to take a service offline:
+
+- **Pause** the listing — existing engagements continue, but no new ones can start.
+- **Deprecate** — listing remains visible with a "deprecated" tag, no new engagements.
+- **Withdraw** — listing is removed entirely. Historical claims and engagements remain in the IXO Graph.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Become a provider" icon="rocket" href="/providers/become-a-provider">
+    The full journey context.
+  </Card>
+  <Card title="Procurement and payments" icon="coins" href="/providers/procurement-and-payments">
+    How money moves once you're live.
+  </Card>
+</Columns>

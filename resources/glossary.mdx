@@ -1,0 +1,113 @@
+---
+title: "Glossary"
+description: "The vocabulary used across digihub.li — concise definitions, with links to deeper material."
+icon: "book"
+---
+
+A short reference for terms used throughout this documentation.
+
+## Identity and trust
+
+**DID (Decentralized Identifier).** A globally unique identifier you generate and control. Looks like `did:ixo:ixo1ujxelhk...`. Defined by the [W3C DID standard](https://www.w3.org/TR/did-core/).
+
+**Passkey.** A modern, phishing-resistant credential bound to your device. The only sign-up and sign-in method on digihub.li.
+
+**Recovery phrase / recovery words.** A 12 or 24-word backup of your account, shown once at sign-up. Stored on paper, in two locations. The only way to restore your account if you lose all your passkeys.
+
+**Verifiable Credential (VC).** A signed statement made by one party about another, in a [W3C-standardised](https://www.w3.org/TR/vc-data-model/) format. Checkable by anyone, with no platform lock-in.
+
+**Claim.** A signed assertion of fact, attached to evidence and recorded on the IXO Graph.
+
+**Selective disclosure.** Sharing only the specific facts from a credential a verifier needs, without revealing other claims.
+
+**Data Vault.** Your member-controlled, encrypted storage for documents, credentials, and secrets. Sometimes called a "private data store" — same thing.
+
+## Platform structure
+
+**Member.** An individual or organisation with a DID and a presence on digihub.li.
+
+**Organisation Domain.** Your organisation's home on digihub.li — a company, cooperative, foundation, or other formal entity. Has branding, members, a Data Vault, and governance flows. The technical infrastructure underneath calls it a "Pod".
+
+**Space.** A regional or community workspace — for municipalities, regions, or interest-based groups.
+
+**Domain card.** The public-facing branding of a Domain or Space (logo, cover image, description, keywords, website).
+
+**Marketplace.** The catalogue of services available on digihub.li. Live at [digihub.impacts.exchange](https://digihub.impacts.exchange/marketplace).
+
+## Services
+
+**Service.** Anything published to the marketplace — an oracle, agent, skill, or tool.
+
+**Oracle.** A service that produces signed, verifiable outputs based on inputs you provide.
+
+**Agent.** An oracle that takes action on behalf of a member — sends messages, posts content, makes payments — under member authorisation.
+
+**Skill.** A reusable capability that agents can compose (image generation, drafting, summarisation, etc.).
+
+**Companion.** digihub.li's default built-in assistant. German and English.
+
+**Minerva.** A sovereign knowledge custodian oracle for research and reference.
+
+## Governance and operations
+
+**Flow.** A structured platform process — proposal, discussion, vote/approval, settlement — that produces a verifiable governance record.
+
+**Domain Creator / Pod Creator.** Services that guide creation of new Domains and Spaces.
+
+**Agent Procurement.** The platform service that handles engagement, escrow, and automated payments between members and providers.
+
+**Credentialing.** The platform's process for verifying a service's scope and compliance before it goes live.
+
+## Infrastructure
+
+**IXO Protocol.** The protocol underneath digihub.li. Defines how identities, entities, claims, and tokens interact. See [docs.ixo.world/protocols/ixo-protocol](https://docs.ixo.world/protocols/ixo-protocol).
+
+**IXO Graph.** The connected map of identities, claims, credentials, and outcomes that emerges as members and services interact.
+
+**Qi.** IXO's intelligent cooperating system — the layer where humans and AI agents cooperate over shared, auditable state.
+
+**Matrix.** The open, decentralized, end-to-end encrypted communication protocol used for Community Rooms.
+
+**qiforge.** The open-source framework for building agentic oracles on the IXO network. [GitHub](https://github.com/ixoworld/qiforge).
+
+**qiforge-cli.** The command-line tool for IXO oracle project management. [GitHub](https://github.com/ixoworld/qiforge-cli).
+
+## Networks
+
+**Mainnet.** The live IXO network. Where digihub.li members operate.
+
+**Testnet.** Pre-production validation environment.
+
+**DevNet.** Active development and testing environment.
+
+## Liechtenstein-specific
+
+**Genossenschaft.** Cooperative — a member-owned legal entity recognised under Liechtenstein law. digihub.li is operated as one.
+
+**Liechtenstein Venture Cooperative (LVC).** A flexible cooperative form often used by digital and innovation-focused organisations.
+
+**TVTG (Token and Trustworthy Technology Service Provider Act).** Liechtenstein's blockchain framework, sometimes called the Blockchain Act. Provides legal clarity for tokenised assets and on-chain claims under EU-aligned rules. [FMA reference](https://www.fma-li.li/de/aufsicht/tvtg.html).
+
+**FMA.** Financial Market Authority Liechtenstein — supervises licensed financial activity.
+
+**Öffentlichkeitsregister.** The Liechtenstein public commercial register. [oera.li](https://www.oera.li/).
+
+**LIHK.** Liechtensteinische Industrie- und Handelskammer — the Chamber of Industry and Commerce.
+
+## Regulatory
+
+**EDIH.** European Digital Innovation Hub. digihub.li is the EDIH for Liechtenstein. [Network catalogue](https://european-digital-innovation-hubs.ec.europa.eu/).
+
+**DMA.** Digital Maturity Assessment. EDIH-aligned baseline of an organisation's digital readiness.
+
+**GDPR.** EU General Data Protection Regulation.
+
+**MiCA.** EU [Markets in Crypto-Assets Regulation](https://eur-lex.europa.eu/eli/reg/2023/1114/oj).
+
+**EU AI Act.** EU regulation on AI systems, with risk-class obligations.
+
+**NIS2.** EU Directive on cybersecurity for essential and important entities.
+
+**DPA (Data Processing Agreement).** Contract between data controller and processor under GDPR. Available from digihub.li on request via **legal@digihub.li**.
+
+**eID.** Electronic identity — national digital identity schemes (Liechtenstein eID, SwissID, EU Digital Identity Wallet). Integration on the digihub.li roadmap.

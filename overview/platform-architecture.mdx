@@ -1,0 +1,108 @@
+---
+title: "Platform architecture"
+description: "Organisation Domains, Spaces, Services, and the trust graph — how the pieces fit together."
+icon: "diagram-project"
+---
+
+digihub.li is composed of a small number of building blocks that combine into a flexible, sovereign ecosystem. This page introduces them and shows how they relate.
+
+## The building blocks
+
+<CardGroup cols={2}>
+  <Card title="Members" icon="user">
+    People, with a personal identifier and a passkey. Members can hold credentials, sign claims, and act on behalf of organisations they belong to.
+  </Card>
+  <Card title="Organisation Domains" icon="building">
+    Your organisation's home — a company, cooperative, foundation, or other entity. Has its own identifier, branding, members, Data Vault, and resources. (Technically called a "Pod" in the underlying infrastructure.)
+  </Card>
+  <Card title="Spaces" icon="map">
+    Regional or community workspaces — for municipalities, regions, or thematic groups whose membership is by area or interest rather than by employment.
+  </Card>
+  <Card title="Services" icon="cubes">
+    Agents, oracles, and tools listed in the marketplace. Members consume services; service providers publish them.
+  </Card>
+</CardGroup>
+
+## How they relate
+
+```
+                    ┌─────────────────────────┐
+                    │      Marketplace        │
+                    │  (services published)   │
+                    └────────────┬────────────┘
+                                 │
+              ┌──────────────────┼──────────────────┐
+              ▼                  ▼                  ▼
+        ┌──────────┐        ┌──────────┐        ┌──────────┐
+        │  Domain  │        │  Domain  │        │  Space   │
+        │ (org A)  │        │ (org B)  │        │(region)  │
+        └────┬─────┘        └────┬─────┘        └────┬─────┘
+             │                   │                   │
+             └─────── Members, credentials, claims ──┘
+                                 │
+                                 ▼
+                    ┌─────────────────────────┐
+                    │   IXO trust layer       │
+                    │ DIDs · Claims · Records │
+                    └─────────────────────────┘
+```
+
+Every Domain, Space, member action, and service interaction produces a signed record on the [IXO trust layer](/overview/powered-by-ixo). The result is a connected graph of identities, claims, credentials, and outcomes that any participant can verify.
+
+## Organisation Domains in detail
+
+When an organisation joins digihub.li, a Domain is created for it with:
+
+- A unique **entity identifier** (e.g. `did:ixo:entity:c663153f8e0dd2237eac9ddf00ef1de7`).
+- A **domain card** — the public-facing branding (logo, cover image, description, keywords, website).
+- **Members and roles** — who can act for the Domain and what they can do.
+- A **resource register** — credentials, claims, and assets held by the Domain.
+- **Flows** — governance procedures (membership, treasury, ownership transfer).
+
+Domains can be **transferred** — the originating account hands ownership over to the organisation itself once it's ready to operate independently. See [Organisation Domains](/members/organisation-domains).
+
+## Spaces in detail
+
+A Space is similar to a Domain, but its membership model is different. Where a Domain represents an organisation with formal members, a Space represents an **area, region, municipality, or community of interest**. Spaces are how digihub.li supports public-sector use cases and place-based ecosystems.
+
+A municipality, for example, might run a Space for its residents and a set of nested Spaces for local initiatives.
+
+## Services
+
+Services are the working surface of the platform. They are published to the marketplace by either digihub.li itself, by IXO, or by independent service providers. Members enable services for their Domain or Space and use them inside the platform.
+
+The current catalogue includes:
+
+- A built-in **Companion** assistant.
+- **Community Rooms** for chat, voice, and video over Matrix.
+- A **Data Vault** for encrypted storage and sharing.
+- The **Digital Maturity Assessment** workflow.
+- **Grant-writing**, **report generation**, and **social-media** agents.
+- **Oracle** services for credential issuance and verification.
+- **Governance flows** for treasury and membership decisions.
+- **Payments** processing and **agent procurement**.
+
+See [services for members](/members/services/companion) and the [provider catalogue](/providers/services-catalogue) for the full list.
+
+## Networks
+
+The platform runs across three IXO networks. As a member you'll work on Mainnet automatically. Service providers build and test on DevNet before promoting to Mainnet.
+
+| Network | Purpose | URL |
+| :-- | :-- | :-- |
+| **Mainnet** | Live platform for members | [digihub.impacts.exchange](https://digihub.impacts.exchange/marketplace) |
+| **Testnet** | Pre-production validation | [test.portal.qi.space](https://test.portal.qi.space/marketplace) |
+| **DevNet** | Active development and testing | [dev.portal.qi.space](https://dev.portal.qi.space/workspace) |
+
+Read more in [Networks](/resources/networks).
+
+## Where to go next
+
+<Columns cols={2}>
+  <Card title="Powered by IXO" icon="bolt" href="/overview/powered-by-ixo">
+    The trust layer that makes the architecture work.
+  </Card>
+  <Card title="Get started as a member" icon="user-plus" href="/members/quickstart">
+    Open the platform and create your account.
+  </Card>
+</Columns>

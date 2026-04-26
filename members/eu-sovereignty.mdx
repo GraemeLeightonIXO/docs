@@ -1,0 +1,128 @@
+---
+title: "EU sovereignty in practice"
+description: "What sovereignty means for you as a digihub.li member, day to day — with concrete proof points and a clear regulatory position."
+icon: "flag"
+---
+
+digihub.li is designed for European organisations operating under European rules. This page summarises the protections you get, the obligations the platform helps you meet, and — importantly — what we say is in place today versus what's on the roadmap. No vague claims.
+
+## What you get
+
+<CardGroup cols={2}>
+  <Card title="Your data stays under your keys" icon="lock">
+    The platform operator cannot read your encrypted Data Vault contents or your end-to-end encrypted messages.
+  </Card>
+  <Card title="Your identity is portable" icon="passport">
+    Your DID, credentials, and history travel with you — across digihub.li, across IXO-based systems, and beyond.
+  </Card>
+  <Card title="Decisions are verifiable" icon="check-double">
+    Governance, credentials, and outcomes are signed records, checkable by any counterparty.
+  </Card>
+  <Card title="You can leave" icon="door-open">
+    Your account and Data Vault stay yours. There is no platform lock-in. No exit fee.
+  </Card>
+</CardGroup>
+
+## Operating jurisdiction
+
+digihub.li is operated from Liechtenstein, an EEA member state. Liechtenstein's legal framework includes the **TVTG** ([Trustworthy Technologies Act / Token and Trustworthy Technology Service Provider Act](https://www.fma-li.li/de/aufsicht/tvtg.html), sometimes called the Blockchain Act), which provides legal clarity for tokenised assets and on-chain claims under EU-aligned rules.
+
+The cooperative is registered in Liechtenstein. The full impressum is on the [Support page](/support/support#imprint).
+
+## Hosting and data residency
+
+| | |
+| :-- | :-- |
+| **Member data hosting** | EEA-located infrastructure |
+| **Encryption at rest** | Member-key-derived encryption for Data Vault contents |
+| **Encryption in transit** | TLS 1.3+ for all platform connections; end-to-end encryption for Community Rooms |
+| **Backup location** | EEA |
+| **Sub-processors** | Listed in the Data Processing Agreement (DPA), available via legal@digihub.li |
+
+## GDPR
+
+| Aspect | What's in place today |
+| :-- | :-- |
+| Lawful basis | Documented per service on the marketplace listing |
+| Member control over data | Selective disclosure; explicit, time-bounded access grants; revocable at any time |
+| Audit trail | Every access grant and every action recorded in your audit trail |
+| Data subject rights | Member self-service for access, rectification, erasure (where consistent with verifiable records) |
+| Data Processing Agreement | Available on request from **legal@digihub.li** |
+| DPO | Contactable at **dpo@digihub.li** (placeholder — to be confirmed) |
+
+For the full GDPR position, including the digihub.li role (controller / processor) per service category, see the DPA.
+
+## EU AI Act
+
+| Aspect | What's in place today |
+| :-- | :-- |
+| AI service disclosure | Every AI-powered service declares its AI Act risk class on the marketplace listing |
+| Training data sources | Declared by service providers as part of credentialing |
+| Audit logging | Every oracle run produces a signed record on the IXO Graph |
+| High-risk applications | Not approved for general member use without additional controls; reviewed case-by-case |
+| Member transparency | Each enabled service shows what data it accesses and what it produces |
+
+This is an evolving regulatory area. Where the AI Act introduces new obligations between today and full enforcement, the platform is being aligned in step.
+
+## MiCA
+
+| Aspect | Status |
+| :-- | :-- |
+| Platform-level token issuance | Not currently offered as a regulated activity |
+| Payments | Card payments via licensed third-party (Stripe); bank transfer for invoicing |
+| Stablecoin / e-money services | **On roadmap.** Will operate through licensed providers when introduced |
+| Digital Passport service | **On roadmap.** Will support portable compliance attestations contemplated under MiCA |
+
+If you intend to use the platform for regulated digital-asset activity, contact **legal@digihub.li** before doing so.
+
+## FMA (Liechtenstein Financial Market Authority)
+
+digihub.li itself is **not a licensed financial institution**. Activities falling under [FMA](https://www.fma-li.li/) supervision — securities, e-money, banking — are operated either:
+
+- Through licensed third-party providers integrated into the platform (e.g. payments via Stripe), or
+- By individual members and service providers under their own licensing.
+
+The platform will provide platform-level information to support FMA inquiries on request, in line with the cooperative's legal obligations.
+
+## EDIH and EU programmes
+
+- digihub.li is the **[European Digital Innovation Hub for Liechtenstein](https://european-digital-innovation-hubs.ec.europa.eu/edih-catalogue/digihubli)** in the EU's EDIH network.
+- The **Digital Maturity Assessment** is integrated into the platform — see [DMA](/members/services/digital-maturity-assessment).
+- Reporting flows align with EDIH expectations for SME and public-sector engagement.
+- Member organisations have a direct connection to the wider EDIH network.
+
+## Certifications and audits
+
+- **ISO 27001:** Targeted; certification work is in progress. Status will be published on the [Support page](/support/support).
+- **SOC 2:** Not currently held.
+- **External penetration testing:** Conducted on a recurring basis. Reports available under NDA via **legal@digihub.li**.
+
+We list these honestly. If your procurement requires a certification we don't yet hold, let's discuss the timeline together.
+
+## What this means day-to-day
+
+| Scenario | What happens |
+| :-- | :-- |
+| You receive a GDPR data-subject request | Your audit trail shows what was collected, when, and on what basis. Selective-disclosure design means most of what was "collected" never left the member's keys. |
+| A regulator asks for a list of services running in your Domain | Your service register is on the platform. The audit trail of approvals is in the governance record. |
+| A funder asks for proof of a delivered outcome | The signed claim from the relevant oracle run is enough. No back-office access required. |
+| Your DPO asks for the sub-processor list | Available in the DPA from **legal@digihub.li**. |
+| You need to demonstrate AI Act readiness | Each AI-powered service in your Domain shows its risk class, scope, and audit logs. |
+| You stop using the platform | Your DID, credentials, and Data Vault contents stay with you. Public claims you signed remain verifiable independently. |
+
+## Where to go next
+
+<Columns cols={2}>
+  <Card title="Sovereign ecosystems" icon="shield-check" href="/overview/sovereign-ecosystems">
+    The deeper rationale for the design.
+  </Card>
+  <Card title="Powered by IXO" icon="bolt" href="/overview/powered-by-ixo">
+    The infrastructure that makes the protections technically real.
+  </Card>
+  <Card title="Support" icon="headset" href="/support/support">
+    Request DPA, attestations, or a regulatory call.
+  </Card>
+  <Card title="FAQ" icon="circle-question" href="/support/faq">
+    Common privacy and compliance questions.
+  </Card>
+</Columns>

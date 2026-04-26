@@ -1,0 +1,80 @@
+---
+title: "Oracle Creator"
+description: "Build oracles with qiforge — the IXO framework for agentic services."
+icon: "circle-nodes"
+---
+
+Oracles are the publishable, verifiable services in the digihub.li marketplace. The reference framework for building them is [qiforge](https://github.com/ixoworld/qiforge), an open-source toolkit built on LangGraph, Matrix, and NestJS.
+
+## What qiforge gives you
+
+- **Conversation flows** — define complex multi-step interactions between members and your oracle.
+- **Matrix integration** — your oracle has a Matrix identity and can participate in rooms with members.
+- **Marketplace registration** — publish your oracle so it appears in the digihub.li catalogue.
+- **Signing and claims** — every oracle output is signed with your service DID and recorded on the IXO Graph.
+- **State and storage** — Matrix as the datastore; resources linked on the IXO blockchain.
+
+## qiforge-cli
+
+The companion tool [qiforge-cli](https://github.com/ixoworld/qiforge-cli) handles project scaffolding and lifecycle:
+
+- Bootstrap a new oracle project.
+- Generate the oracle's DID and signing keys.
+- Build, test, and run locally.
+- Deploy to DevNet, Testnet, and Mainnet.
+- Manage marketplace listings.
+
+The CLI works with your wallet for signing operations. Make sure your wallet profile and the CLI target the **same network** — see [Networks](/resources/networks) if you hit a network mismatch error.
+
+## Build flow
+
+<Steps>
+  <Step title="Scaffold">
+    Use qiforge-cli to create a new oracle project with the structure and templates ready to go.
+  </Step>
+  <Step title="Define the conversation">
+    Use LangGraph to specify the steps, states, and decisions in your oracle's interaction with members.
+  </Step>
+  <Step title="Implement skills">
+    Pull in skills from [ixo-agent-skills](https://github.com/ixoworld/ixo-agent-skills) or write your own. See [Agent skills](/providers/agent-skills).
+  </Step>
+  <Step title="Wire up signing">
+    Sign outputs with your service DID. The framework records signed claims to the IXO Graph automatically.
+  </Step>
+  <Step title="Test on DevNet">
+    Run end-to-end on DevNet. Use a DevNet wallet profile and a DevNet entity for your oracle.
+  </Step>
+  <Step title="Get credentialed">
+    Submit your oracle for credentialing. See [Credentialing and compliance](/providers/credentialing-and-compliance).
+  </Step>
+  <Step title="Promote">
+    Promote to Testnet for validation, then to Mainnet for member use.
+  </Step>
+</Steps>
+
+## When to use the no-code Oracle Creator
+
+A no-code **Oracle Creator** service is in development on the platform. It lets you stand up a working oracle from a configuration UI, using pre-built skills, without writing code. It's appropriate when:
+
+- Your oracle is composable from existing skills.
+- The conversation flow is well-defined.
+- You don't need custom backend integrations.
+
+For more complex oracles — bespoke skills, regulated workflows, or external system integrations — build with qiforge directly.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Agent skills" icon="wand-magic-sparkles" href="/providers/agent-skills">
+    The capabilities your oracle composes.
+  </Card>
+  <Card title="Hosting models" icon="server" href="/providers/hosting-models">
+    Where your oracle runs in production.
+  </Card>
+  <Card title="qiforge" icon="github" href="https://github.com/ixoworld/qiforge">
+    The framework repository.
+  </Card>
+  <Card title="qiforge-cli" icon="terminal" href="https://github.com/ixoworld/qiforge-cli">
+    The command-line tool.
+  </Card>
+</Columns>

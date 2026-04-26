@@ -1,0 +1,76 @@
+---
+title: "Governance and flows"
+description: "Make decisions on the platform — membership, treasury, and ownership transfer."
+icon: "people-group"
+---
+
+A **flow** is a structured process that runs on digihub.li. Flows take a decision through a defined set of steps — proposals, votes, approvals, and on-chain settlement — and produce a verifiable record of the outcome.
+
+## What flows are for
+
+Flows are the platform's way of running organisational decisions transparently. They turn governance from a meeting note into an auditable artefact.
+
+<CardGroup cols={2}>
+  <Card title="Membership" icon="users">
+    Add or remove Domain members, change roles, approve invitations.
+  </Card>
+  <Card title="Branding" icon="palette">
+    Approve updates to a Domain's domain card — logo, description, keywords.
+  </Card>
+  <Card title="Treasury" icon="coins">
+    Authorise spending, manage Domain-held assets, schedule disbursements.
+  </Card>
+  <Card title="Ownership transfer" icon="right-left">
+    Hand a Domain from one owner (or an onboarder) to another.
+  </Card>
+</CardGroup>
+
+## How a flow runs
+
+1. **Proposal.** A member with the right role opens a flow with a defined proposal.
+2. **Discussion.** Other members can comment and ask questions inside the flow's room.
+3. **Vote / approval.** Depending on the flow type, members vote, approve, or sign.
+4. **Settlement.** The decision is recorded on-chain and any related actions (membership change, payment, transfer) execute.
+5. **Audit trail.** The full flow becomes part of the Domain's record and is verifiable.
+
+## Standard flows
+
+The platform ships with templates for the most common flows. Domains can also configure their own.
+
+| Flow | Purpose |
+| :-- | :-- |
+| **Manage Branding** | Update domain card with member approval |
+| **Update Membership** | Add, remove, or re-role members |
+| **Transfer Ownership** | Hand the Domain to a new owner |
+| **Treasury Disbursement** | Authorise a payment from Domain-held assets |
+| **Service Approval** | Approve a new service to operate inside the Domain |
+
+More flow templates are added over time. Domains can request custom flows via the platform team.
+
+## Why on-platform governance matters
+
+Most organisations make decisions in meetings, then record them in minutes. The minutes sit in a folder somewhere. Six months later, no-one is sure exactly what was approved.
+
+Flows replace that pattern with a structured artefact: the proposal, the discussion, the vote, and the settlement are all in one place, signed by the participants, and verifiable by any counterparty. For cooperatives, foundations, and regulated entities, this changes governance from a compliance burden into a competitive advantage.
+
+## Flows and verifiability
+
+Every flow produces a record on the [IXO Graph](https://docs.ixo.world/articles/ixo-graph). A funder, regulator, or auditor can verify:
+
+- That a particular decision was approved.
+- Who voted or signed.
+- When the decision settled on-chain.
+- What downstream actions executed as a result.
+
+No back-office access required.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Organisation Domains" icon="building" href="/members/organisation-domains">
+    The entities that flows govern.
+  </Card>
+  <Card title="Credentials" icon="badge-check" href="/members/credentials">
+    Many flows issue or revoke credentials as their on-chain effect.
+  </Card>
+</Columns>

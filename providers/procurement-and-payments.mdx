@@ -1,0 +1,90 @@
+---
+title: "Procurement and payments"
+description: "How members engage your service and how you get paid."
+icon: "coins"
+---
+
+digihub.li provides built-in procurement and payments infrastructure so service providers can focus on their service rather than billing systems. The model is simple: members commit a budget, the service delivers, and settlement happens automatically with a verifiable record.
+
+## The Agent Procurement service
+
+Agent Procurement is the platform service that handles engagement, escrow, and automated payments between members and providers. As a provider, you don't have to build any of this yourself.
+
+<CardGroup cols={2}>
+  <Card title="Engagement" icon="handshake">
+    Member commits a budget for a defined task. The terms are recorded as a signed claim.
+  </Card>
+  <Card title="Escrow" icon="vault">
+    Funds are held in escrow until delivery is confirmed.
+  </Card>
+  <Card title="Delivery" icon="truck">
+    Your service executes the task and produces a signed output.
+  </Card>
+  <Card title="Settlement" icon="circle-check">
+    On confirmed delivery, escrow releases. The settlement record is part of the IXO Graph.
+  </Card>
+</CardGroup>
+
+## Pricing models
+
+You can offer your service under any of:
+
+- **Per-call** — fixed price per execution.
+- **Per-task** — fixed price per defined deliverable, regardless of internal calls.
+- **Subscription** — recurring fee for ongoing access.
+- **Performance-based** — payment tied to verified outcome.
+- **Mixed** — combinations of the above.
+
+The pricing model is declared in your marketplace listing.
+
+## Settlement
+
+Settlement happens in supported assets configured at the platform level. Initial support includes:
+
+- **Stablecoins** for fast cross-border settlement.
+- **Local currency rails** through partner integrations (CHF among others, expanding to EUR rails).
+
+A PDF receipt is generated for each settlement and stored in both parties' Vaults for accounting and tax purposes.
+
+## Stripe sub-account
+
+For providers operating as legal entities, digihub.li supports a Stripe sub-account model for fiat collection and disbursement. The sub-account is attached to your provider entity and used for:
+
+- Card-based member payments where preferred.
+- Provider payouts in local currency.
+- Tax-receipt generation.
+
+Setup is part of provider onboarding and requires the standard legal documentation (entity details, beneficial owners, address). The sub-account is yours — digihub.li mediates the integration, not the funds.
+
+## Verifiability
+
+Every transaction produces a signed claim:
+
+- The member's commitment.
+- The escrow event.
+- The service's signed output.
+- The settlement event.
+
+These claims form an audit trail that members, providers, and any counterparty (auditor, regulator, funder) can verify.
+
+## Disputes
+
+If a delivery is contested, the platform supports a dispute flow:
+
+1. Either party opens a dispute in the engagement.
+2. Both parties submit evidence (signed records, outputs, communications).
+3. The dispute is resolved per the engagement terms.
+4. The outcome is recorded as a signed claim and either the escrow releases, returns, or splits.
+
+For high-value engagements, parties can pre-agree on an external arbiter as part of the engagement terms.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Hosting models" icon="server" href="/providers/hosting-models">
+    Operational responsibilities that interact with your billing.
+  </Card>
+  <Card title="Credentialing and compliance" icon="shield-check" href="/providers/credentialing-and-compliance">
+    Required before you can take payments through the platform.
+  </Card>
+</Columns>

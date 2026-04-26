@@ -1,0 +1,57 @@
+---
+title: "Data Vault"
+description: "Encrypted, member-controlled storage for documents, secrets, and credentials."
+icon: "vault"
+---
+
+The Data Vault is your encrypted storage on digihub.li. Files, documents, credentials, and secrets live in a vault under your keys — accessed by you, granted to others on your terms.
+
+## What it does
+
+<CardGroup cols={2}>
+  <Card title="Encrypted at rest" icon="lock">
+    Files are encrypted with keys derived from your DID. The platform operator cannot read your data.
+  </Card>
+  <Card title="Selective sharing" icon="share-nodes">
+    Grant access to a specific file or folder to a specific counterparty for a specific duration.
+  </Card>
+  <Card title="Audit trail" icon="clipboard-list">
+    Every access grant is logged. You can see who has what, and revoke at any time.
+  </Card>
+  <Card title="Portable" icon="suitcase">
+    Vault contents stay with your DID. If you stop using digihub.li, you keep your data.
+  </Card>
+</CardGroup>
+
+## What you might keep in the Vault
+
+- Organisation documents (articles of association, registrations, certificates).
+- Compliance attestations (GDPR, ISO, sector-specific).
+- Reports and assessments produced by services on the platform.
+- Credentials issued by counterparties (qualifications, accreditations, KYC results).
+- Secrets used to connect external systems to agents you operate.
+
+## Working with the Vault
+
+The Vault is exposed across the platform — services that need a file (a report generator, a grant-writing agent, an assessment workflow) ask the Vault for a specific document with a specific purpose. You approve or decline. There is no implicit access.
+
+## Combined with Matrix
+
+When you share a file in a [Community Room](/members/services/community-rooms), it is stored in the Vault and presented to the room participants. The same audit and revocation controls apply.
+
+## Privacy and compliance
+
+- Encryption keys never leave your account unless you authorise it.
+- Access grants are time-bounded and revocable.
+- The platform's role is custodial, not eminent — digihub.li cannot read your data and cannot override your access decisions.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Account and passkeys" icon="key" href="/members/account-and-passkeys">
+    The passkey and recovery phrase that protect your Vault.
+  </Card>
+  <Card title="Credentials" icon="badge-check" href="/members/credentials">
+    Verifiable credentials are kept in the Vault alongside documents.
+  </Card>
+</Columns>

@@ -1,0 +1,101 @@
+---
+title: "Business continuity"
+description: "How to make sure your organisation isn't tied to a single person, device, or recovery phrase."
+icon: "shield-check"
+---
+
+Sovereign identity is powerful. It also means you cannot phone digihub.li to "reset your account" the way you would with a typical SaaS. This page is about making sovereignty practical for an operating business: what to put in place so a lost phone, an unreachable colleague, or a passport-control queue at Zurich Airport never becomes an existential moment.
+
+<Note>
+  This is the page to read **before** something goes wrong. Five minutes spent here saves a difficult conversation with your accountant later.
+</Note>
+
+## The principle
+
+Your **personal account** is yours. Your **Organisation Domain** belongs to your organisation, and should be set up so it survives any single person being unavailable. The pattern below separates these concerns cleanly.
+
+## For your personal account
+
+<Steps>
+  <Step title="Use platform-synced passkeys">
+    Your passkey should sync through your platform's keychain (iCloud Keychain, Google Password Manager, Windows Hello / Microsoft account, 1Password). This means your passkey is on every device you use, automatically.
+  </Step>
+  <Step title="Register a second passkey">
+    Go to **Account → Passkeys → Add passkey** and register a second device that does *not* sync with your main keychain — for example, a hardware key (YubiKey, SoloKey) kept at home or in your office safe. If your primary keychain is ever locked you out, the second passkey gets you in.
+  </Step>
+  <Step title="Save your recovery phrase properly">
+    Paper, two locations, never digital, never shared. See [Save your secret recovery words](/members/get-started#step-3--save-your-secret-recovery-words). For higher-value accounts, a metal backup plate is worth the small cost.
+  </Step>
+  <Step title="Test recovery once">
+    On a spare device, walk through **Restore account** with your recovery phrase. Confirm it works, then forget the device. Doing this once before you need it is the difference between calm and panic.
+  </Step>
+</Steps>
+
+## For your Organisation Domain
+
+The single most important step: **don't have one owner.**
+
+<Steps>
+  <Step title="Add a second owner from day one">
+    From your Domain settings, add a second person with the **Owner** role — your co-founder, your accountant, or another senior staff member with their own personal account. The Domain now requires either one of them to act, and survives if one is unavailable.
+  </Step>
+  <Step title="Define a recovery quorum">
+    For larger Organisation Domains, set a **multi-owner approval requirement** for high-risk actions: ownership transfer, mass member changes, treasury disbursements above a threshold. Two-of-three or three-of-five quorums prevent both single-point-of-failure and single-point-of-compromise. See [Governance and flows](/members/governance-and-flows).
+  </Step>
+  <Step title="Document who has what">
+    Inside your Domain's Data Vault, keep a short living document: **who holds which role, who has emergency contact details for whom, where each owner's recovery phrase is stored** (without the phrase itself). Update it when staff change.
+  </Step>
+  <Step title="Run an annual continuity check">
+    Once a year, walk through the recovery scenarios with your team. Make sure each owner can still access their account, and that the recovery contacts list is current. This takes thirty minutes and prevents most "who has the keys?" emergencies.
+  </Step>
+</Steps>
+
+## What happens if a key person is unreachable
+
+The short answer: **it depends on how you set the Domain up.**
+
+| Scenario | If you set up multi-owner | If you didn't |
+| :-- | :-- | :-- |
+| Single owner unreachable for a few days | Other owners continue operating | The Domain is paused; routine work can wait, urgent work cannot |
+| Single owner unreachable permanently | Other owners can run an ownership transfer flow | Complex recovery — see below |
+| Owner loses their phone but has recovery phrase | They restore on a new device | Same |
+| Owner loses everything (devices and phrase) | Other owners run ownership transfer; lost owner can be restored as a new member | The Domain is potentially unrecoverable; see below |
+
+## When recovery isn't possible internally
+
+If a single-owner Organisation Domain has lost access entirely — no second owner, no recovery phrase — the situation is serious but not always terminal.
+
+- **Public records survive.** Credentials issued by the Domain, claims signed in its name, and the public domain card all remain on the IXO Graph. Counterparties can still verify what the Domain has done.
+- **A new Domain can be created.** Your organisation can register a new Domain and rebuild from public records. It is not the same Domain, but operationally it lets you continue.
+- **digihub.li support can help with limited operations.** For example, marking the lost Domain as "no longer operating" so counterparties don't continue to interact with a dead account. We **cannot** restore access to a Domain we don't have the keys for — that's the design.
+
+If you find yourself in this situation, contact **support@digihub.li** as early as possible.
+
+## A practical pattern for an SME
+
+For an organisation of, say, 5–30 staff, this pattern works well:
+
+1. **Two or three Domain Owners** — typically a managing director, an operations lead, and an external trusted advisor (accountant or legal counsel).
+2. **Each Owner** has a synced primary passkey and a hardware-key passkey at home.
+3. **Each Owner's recovery phrase** is on paper, two locations, with a written note (no phrase) inside the Domain's Vault saying who holds which.
+4. **Treasury actions over CHF 10 000** require a two-of-three Owner approval flow.
+5. **An annual fifteen-minute check-in** at a recurring date confirms the setup is still current.
+
+This is the kind of setup that makes sovereign identity a competitive advantage rather than an operational risk.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Account and passkeys" icon="key" href="/members/account-and-passkeys">
+    Personal-account recovery details.
+  </Card>
+  <Card title="Governance and flows" icon="people-group" href="/members/governance-and-flows">
+    Multi-owner approval flows for risky actions.
+  </Card>
+  <Card title="Get started" icon="user-plus" href="/members/get-started">
+    The full sign-up walkthrough.
+  </Card>
+  <Card title="Support" icon="headset" href="/support/support">
+    When you need a person.
+  </Card>
+</Columns>

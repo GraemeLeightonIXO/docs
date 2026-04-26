@@ -1,0 +1,133 @@
+---
+title: "Organisation Domains"
+description: "Your organisation's home on digihub.li — branding, members, and shared resources."
+icon: "building"
+---
+
+An **Organisation Domain** is your organisation's presence on digihub.li. It's the public face — branding, services, credentials — and the private workspace — members, files, and governance — for a single legal entity (or community).
+
+Two kinds exist:
+
+<CardGroup cols={2}>
+  <Card title="Organisation Domain" icon="building">
+    For formal organisations: companies, cooperatives, foundations, associations. Has a defined membership and legal status.
+  </Card>
+  <Card title="Space" icon="map">
+    For places or communities: municipalities, regions, interest groups. Membership is by area or interest rather than employment.
+  </Card>
+</CardGroup>
+
+The technical infrastructure underneath calls these "Pods" and "Spaces" — you'll see "Pod" in some technical reference material. In day-to-day use, they're just Domains and Spaces.
+
+## What a Domain has
+
+Every Domain comes with:
+
+- A **public domain card** — branding visible in the marketplace.
+- **Members and roles** — who can act for the Domain and what they can do.
+- A **Data Vault** — encrypted storage for documents, credentials, and contracts.
+- A **resource register** — credentials and assets the Domain holds.
+- **Flows** — governance procedures (membership changes, treasury approvals, ownership transfer).
+- A **digital identifier** — a globally unique, portable identity for your organisation on the IXO network.
+
+## The domain card
+
+The domain card is what the rest of the platform sees. It contains:
+
+| Field | Status | Notes |
+| :-- | :-- | :-- |
+| Organisation name | Required | The display name |
+| Website URL | Required | Your public website |
+| Logo | Optional | Square image; a default is used if not supplied |
+| Cover image | Optional | A wide banner; a default is used if not supplied |
+| Purpose | Optional | One-sentence statement of what the Domain is for |
+| Description | Optional | Longer-form description |
+| Keywords | Optional | Tags that help others discover the Domain |
+
+If you don't supply a logo or cover image, digihub.li uses generic visuals during initial setup. You can update them at any time once you take control of the Domain.
+
+## Domain lifecycle
+
+<CardGroup cols={2}>
+  <Card title="Created" icon="seedling">
+    The Domain is set up — typically by digihub.li or a partner during onboarding — with initial branding and a placeholder owner.
+  </Card>
+  <Card title="Reviewed" icon="circle-check">
+    The organisation reviews the domain card to confirm there are no errors and that the description is accurate.
+  </Card>
+  <Card title="Transferred" icon="right-left">
+    Ownership of the Domain is transferred to the organisation's account, giving its members full control.
+  </Card>
+  <Card title="Operated" icon="gear">
+    The organisation manages members, branding, services, and governance flows themselves.
+  </Card>
+</CardGroup>
+
+## Members and roles
+
+A Domain has at least one Owner. **For business continuity, we strongly recommend at least two.** Owners can add members, set roles, and run governance flows.
+
+| Role | Typical permissions |
+| :-- | :-- |
+| **Owner** | Full control, including transfer and member management |
+| **Admin** | Manages members, branding, and services (no transfer) |
+| **Member** | Uses services on behalf of the Domain |
+| **Observer** | Read-only — useful for advisors or auditors |
+
+Roles and permissions are configured per Domain. See [Business continuity](/members/business-continuity) for the multi-owner pattern.
+
+## Updating your Domain
+
+Once you've taken ownership:
+
+- Update the domain card (logo, cover, description, keywords).
+- Add or remove members.
+- Enable or disable services.
+- Run governance flows (see [Governance and flows](/members/governance-and-flows)).
+- Issue credentials to members or counterparties.
+
+## Linking to public records
+
+Linking your Domain to the [Liechtenstein Public Register (Öffentlichkeitsregister)](https://www.oera.li/) is on the roadmap. For now, your Domain shows your registered website and standard branding fields. Over time, signed attestations from public registers can be attached to the Domain to give counterparties additional verification.
+
+## Spaces in detail
+
+A Space is similar to a Domain but represents a **place or community of interest** rather than a formal organisation. Use a Space for:
+
+- A municipality or canton.
+- A region or thematic area.
+- A community group with informal membership.
+- Any context where membership is by area or interest, not employment.
+
+A Space can be marked as a **regional member space** or **area space** when it's set up, which affects how it appears in the marketplace and what governance flows are available to it.
+
+## When to use a Domain vs a Space
+
+| Use case | Recommended |
+| :-- | :-- |
+| Limited company / GmbH / AG | Domain |
+| Cooperative (Genossenschaft) | Domain |
+| Foundation, NGO, association | Domain |
+| Municipality | Space |
+| Regional development group | Space |
+| Sustainability community | Space |
+| Cross-organisation working group | Space |
+
+If you're not sure, start with a Domain — it can be paired with one or more Spaces later.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Companion" icon="message" href="/members/services/companion">
+    The built-in assistant that helps you set up your Domain.
+  </Card>
+  <Card title="Business continuity" icon="shield-check" href="/members/business-continuity">
+    Multi-owner setup so your Domain isn't tied to one person.
+  </Card>
+  <Card title="Governance and flows" icon="people-group" href="/members/governance-and-flows">
+    Run membership, treasury, and ownership decisions.
+  </Card>
+  <Card title="Credentials" icon="badge-check" href="/members/credentials">
+    Issue and hold verifiable credentials at the Domain level.
+  </Card>
+</Columns>

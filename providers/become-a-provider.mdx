@@ -1,0 +1,125 @@
+---
+title: "Become a service provider"
+description: "Publish agents, oracles, and tools to the digihub.li marketplace — from a one-person studio to a full provider organisation."
+icon: "rocket"
+---
+
+digihub.li's marketplace is open to independent service providers. If you build agents, oracles, or specialised tools that European organisations would value, you can publish them to a curated catalogue used by Domains and Spaces across the platform.
+
+There are two paths in: a **light path** for individual builders shipping a focused service, and a **full path** for studios and operators delivering a credentialed product across multiple categories. Pick the one that matches your situation.
+
+## What you can offer
+
+<CardGroup cols={2}>
+  <Card title="Oracles" icon="circle-nodes">
+    Verifiable services with signed inputs and outputs — research agents, report generators, assessors.
+  </Card>
+  <Card title="Agents" icon="robot">
+    Action-taking services — social-media posting, scheduling, outreach — operating under member authorisation.
+  </Card>
+  <Card title="Skills" icon="wand-magic-sparkles">
+    Modular capabilities (image generation, document drafting, summarisation) that other agents can compose.
+  </Card>
+  <Card title="Tools" icon="screwdriver-wrench">
+    Specialist utilities for credential issuance, compliance attestation, data integration.
+  </Card>
+</CardGroup>
+
+## Light path for individual builders
+
+For freelancers and small studios shipping a focused service. Designed to get a working, paid service in front of members in **about a week** — not a quarter.
+
+<Steps>
+  <Step title="Pick something narrow">
+    A skill that does one thing well — drafting a particular document type, generating a sector-specific summary, translating between two specific contexts. Narrow ships.
+  </Step>
+  <Step title="Build with what's already there">
+    Use existing skills from [ixo-agent-skills](https://github.com/ixoworld/ixo-agent-skills) wherever you can. Compose, don't reinvent. The hello-world is provably small.
+  </Step>
+  <Step title="Test on DevNet">
+    Deploy to the [DevNet portal](https://dev.portal.qi.space/workspace) and walk through the user flow yourself. A good first version is end-to-end imperfect, not partially perfect.
+  </Step>
+  <Step title="Light credentialing">
+    Self-declare scope, GDPR posture, and AI Act class (typically minimal/limited risk for a small drafting service). The light review takes a few days, not weeks.
+  </Step>
+  <Step title="Publish per-task">
+    Promote to Mainnet and list with per-task pricing. Settlement, escrow, and receipts are handled for you. Iterate based on real member feedback.
+  </Step>
+</Steps>
+
+This is the right path if your service is in scope of light credentialing — non-regulated activity, no special-category data, no high-risk AI. Most drafting, summarising, and matching services qualify.
+
+## Full path for studios and operators
+
+For organisations delivering a fully-featured service, especially in regulated categories.
+
+<Steps>
+  <Step title="Build">
+    Develop with [qiforge](https://github.com/ixoworld/qiforge) (the agentic-oracle framework), [Agent Skills](https://github.com/ixoworld/ixo-agent-skills), or your own stack — anything that can issue and verify signed claims.
+  </Step>
+  <Step title="Test on DevNet">
+    Deploy to DevNet for development and integration testing. Build account profiles in the wallet on the DevNet network.
+  </Step>
+  <Step title="Get fully credentialed">
+    Submit for full credentialing — declare scope, data handling, operating boundaries, and attach compliance documentation (GDPR, AI Act, sector-specific).
+  </Step>
+  <Step title="Validate on Testnet">
+    Run pre-production validation on [Testnet](https://test.portal.qi.space/marketplace).
+  </Step>
+  <Step title="Publish to Mainnet">
+    Promote to the live [marketplace](https://digihub.impacts.exchange/marketplace). Members can discover, enable, and engage your service.
+  </Step>
+</Steps>
+
+The full path is the right choice for services handling personal data at scale, regulated activity, or anything that needs strong member-trust signals from day one.
+
+## What you commit to
+
+Service providers on digihub.li commit to:
+
+- **Sovereignty.** You don't store member data outside the system without an explicit authorisation flow.
+- **Verifiability.** Your outputs are signed and traceable.
+- **Transparency.** Your scope, data handling, and operating model are declared and visible to members.
+- **Compliance.** You maintain the credentials and attestations relevant to your service category.
+
+In return, you get:
+
+- A curated audience of European Domains and Spaces.
+- Built-in payment, escrow, and procurement infrastructure.
+- A trust layer that handles identity, signing, and verification — so your service can focus on the value it delivers.
+- Discoverability through the marketplace and matching services.
+
+## Hosting
+
+You can choose where your service runs:
+
+| Model | When to use |
+| :-- | :-- |
+| **Self-hosted** | You operate the infrastructure and bill members for usage. Full sovereignty, full responsibility. |
+| **IXO-hosted** | IXO runs the infrastructure for you on a hosted-service basis. Faster to ship; less operational overhead. |
+| **digihub.li-hosted** | digihub.li-operated infrastructure for selected services. Available case-by-case. |
+
+See [Hosting models](/providers/hosting-models) for details.
+
+## Where to go next
+
+<Columns cols={2}>
+  <Card title="Services catalogue" icon="list" href="/providers/services-catalogue">
+    What's live and where the gaps are.
+  </Card>
+  <Card title="Building agent skills" icon="wand-magic-sparkles" href="/providers/agent-skills">
+    Add capabilities using the IXO skills repository.
+  </Card>
+  <Card title="Oracle Creator" icon="circle-nodes" href="/providers/oracle-creator">
+    Build oracles with the qiforge framework.
+  </Card>
+  <Card title="Credentialing and compliance" icon="shield-check" href="/providers/credentialing-and-compliance">
+    Trust requirements for publishing.
+  </Card>
+  <Card title="Procurement and payments" icon="coins" href="/providers/procurement-and-payments">
+    How members engage and how you get paid.
+  </Card>
+  <Card title="Partnerships" icon="handshake" href="/support/support">
+    Talk to the digihub.li team about a service idea.
+  </Card>
+</Columns>

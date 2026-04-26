@@ -1,0 +1,126 @@
+---
+title: "Account and passkeys"
+description: "How passkeys, recovery, and devices work on digihub.li."
+icon: "key"
+---
+
+digihub.li uses **passkeys** as the only sign-up and sign-in method. Behind the scenes, every member has a [decentralized identifier](https://www.w3.org/TR/did-core/) (DID) — but you don't need to manage it. Your passkey signs in to your account, and the platform handles the rest.
+
+## How sign-in works
+
+<CardGroup cols={2}>
+  <Card title="Passkey" icon="fingerprint">
+    A device-bound credential — Face ID, Touch ID, fingerprint, Windows Hello, or a hardware key. Created on your device, never leaves it.
+  </Card>
+  <Card title="Account DID" icon="id-card">
+    Your portable digital identity, anchored on the IXO network. Looks like `did:ixo:ixo1ujxelhk...`. Created when you sign up; bound to your passkey.
+  </Card>
+  <Card title="Recovery phrase" icon="key">
+    A 12 or 24-word backup that can restore your account if you lose all your devices. Shown once, at sign-up.
+  </Card>
+  <Card title="Data Vault" icon="vault">
+    Your encrypted personal storage on the platform — credentials, documents, secrets. Provisioned automatically when you sign up.
+  </Card>
+</CardGroup>
+
+## Day-to-day: signing in
+
+You sign in with your passkey. That's it. There is no password, no separate wallet app to open, no QR code to scan. When the platform needs you to authorise an action — issuing a credential, approving a payment, casting a governance vote — your device prompts you with the usual unlock and you approve.
+
+If your passkey is synced through your platform's keychain (iCloud Keychain, Google Password Manager, Windows Hello / Microsoft account, 1Password, etc.), you can sign in seamlessly from any of your devices.
+
+## Adding a device
+
+The simplest way to add a device is to let your platform's keychain sync your passkey to it — sign into iCloud / Google / Microsoft on the new device and your digihub.li passkey shows up.
+
+If your new device can't sync (different platform, no keychain), you have two options:
+
+<Steps>
+  <Step title="Add a new passkey from a signed-in device">
+    From a device you're already signed in on, go to **Account → Passkeys → Add passkey** and follow the prompts. The platform binds the new passkey to the same account.
+  </Step>
+  <Step title="Or use your recovery phrase">
+    On the new device, choose **Restore account**, enter your recovery phrase, and create a fresh passkey on that device. The new passkey is bound to your existing account.
+  </Step>
+</Steps>
+
+## Managing your passkeys
+
+From **Account → Passkeys** you can:
+
+- **List** all passkeys registered to your account, with the device they're on and when they were last used.
+- **Add** a passkey for a new device.
+- **Rename** a passkey for clarity (e.g. *"Work laptop"*, *"Personal phone"*, *"YubiKey 5C"*).
+- **Revoke** a passkey if you lose the device or no longer need it.
+
+Revoking a passkey is immediate. If a device is lost or stolen, revoke its passkey first — the recovery phrase is your backstop, not the only line of defence.
+
+## The recovery phrase
+
+Your recovery phrase is shown **once**, right after sign-up. It is the master backup for your account.
+
+<Warning>
+  The recovery phrase is the only way to restore your account if you lose all your passkeys. It is not stored by digihub.li or IXO — nobody can recover it for you.
+</Warning>
+
+For full guidance on storing the recovery phrase safely, see [Get started — Save your secret recovery words](/members/get-started#step-3--save-your-secret-recovery-words).
+
+Quick reminders:
+
+- Write it on paper. Store it offline. Make a second copy in a different location.
+- Never type it into a website, photograph it, or store it in cloud notes or unencrypted files.
+- Never share it. No legitimate support person will ever ask for it.
+
+## Hardware keys for higher assurance
+
+If your account governs significant assets or operates an Organisation Domain with regulated obligations, you can register a **FIDO2 hardware key** (YubiKey, SoloKey, Nitrokey, etc.) as your passkey. Hardware keys:
+
+- Don't sync to any cloud.
+- Require physical possession to sign in.
+- Are immune to phishing and to malware on your computer.
+
+Many members use a hardware key as a second-factor passkey alongside a synced device passkey, so daily sign-in is convenient but high-value actions can require the hardware key.
+
+## What if I lose everything?
+
+If you lose every device you've registered and you don't have your recovery phrase, **the account is unrecoverable**. digihub.li cannot reset it. IXO cannot reset it. The whole point of sovereign identity is that no central party can.
+
+This is why the recovery-phrase practice matters. Treat it like the keys to your house — and keep a spare somewhere safe.
+
+## Your DID under the hood
+
+You don't need to think about your DID, but here's what it is:
+
+- A **globally unique, portable identifier** anchored on the IXO network.
+- Used by every signed action on the platform — credentials issued to you, credentials you've issued, governance votes, service authorisations.
+- **Portable**: it works on digihub.li, on other IXO-based platforms, and stays with you if you ever leave digihub.li.
+- Generated cryptographically when you sign up. Your passkey signs operations on its behalf.
+
+If you want the full picture, see [Powered by IXO](/overview/powered-by-ixo).
+
+## Privacy
+
+The passkey + DID model gives you control over how much of your identity any counterparty sees:
+
+- Counterparties verify your **credentials**, not your raw identity.
+- An Organisation Domain can publish a domain card without exposing internal membership.
+- Services request specific data with specific purposes — never blanket access.
+
+This is the [sovereign ecosystem](/overview/sovereign-ecosystems) design in practice.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Get started" icon="user-plus" href="/members/get-started">
+    The full sign-up walkthrough.
+  </Card>
+  <Card title="Organisation Domains" icon="building" href="/members/organisation-domains">
+    Set up the organisational side of your account.
+  </Card>
+  <Card title="Business continuity" icon="shield-check" href="/members/business-continuity">
+    Multi-owner Domains, recovery quorums, and continuity patterns.
+  </Card>
+  <Card title="Data Vault" icon="vault" href="/members/services/data-vault">
+    The full reference for your encrypted storage.
+  </Card>
+</Columns>

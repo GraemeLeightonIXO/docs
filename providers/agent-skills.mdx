@@ -1,0 +1,76 @@
+---
+title: "Agent skills"
+description: "Add modular capabilities to agents using the IXO skills framework."
+icon: "wand-magic-sparkles"
+---
+
+A **skill** is a discrete capability an agent can use — generating an image, drafting a post, summarising a document, querying a credential. Skills are designed to be composable: an agent assembles the skills it needs to complete a task.
+
+## The IXO skills repository
+
+The reference implementation lives at [ixoworld/ixo-agent-skills](https://github.com/ixoworld/ixo-agent-skills). It is Python-based, Apache-2.0 licensed, and contains:
+
+- A skill abstraction (inputs, outputs, signatures).
+- A library of common skills you can re-use.
+- Tooling to register new skills with an agent.
+- Tests and reference workflows.
+
+## When to build a skill vs an agent vs an oracle
+
+<CardGroup cols={2}>
+  <Card title="Skill" icon="puzzle-piece">
+    A reusable capability. Stateless. Composable. Use when the same operation is needed across many agents.
+  </Card>
+  <Card title="Agent" icon="robot">
+    A goal-driven worker that uses skills to complete tasks under member authorisation.
+  </Card>
+  <Card title="Oracle" icon="circle-nodes">
+    A verifiable service producing signed inputs and outputs. Use when traceability of the service itself is the value.
+  </Card>
+</CardGroup>
+
+In practice you'll often build all three: skills as the building blocks, agents as the workers, oracles as the published, verifiable services that members consume.
+
+## Building a skill
+
+A skill exposes:
+
+- **Inputs.** Typed parameters for what it needs.
+- **Outputs.** Typed results.
+- **Side effects.** Whether it writes anywhere, calls external systems, or mutates state.
+- **Identity.** The skill's signing key (so its outputs are attributable).
+- **Manifest.** Metadata for discoverability — name, description, scope, compliance class.
+
+You implement the skill against the framework, write tests, and register it with an agent. The framework handles signing, logging, and integration with the IXO Graph.
+
+## Reference: common skills
+
+The skills library includes ready-to-use implementations of:
+
+- Document drafting and summarisation.
+- Image generation and editing.
+- Social-media content drafting.
+- Knowledge retrieval against IXO-indexed sources.
+- Credential issuance helpers.
+- Vault read/write helpers (with member authorisation).
+
+## Publishing skills
+
+If you want your skill to be re-usable by other providers, you can publish it as a package and register it in the skills directory. Other agent developers can then depend on it, with versioning and signing.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Oracle Creator" icon="circle-nodes" href="/providers/oracle-creator">
+    Build oracles using qiforge — the framework that consumes skills.
+  </Card>
+  <Card title="Hosting models" icon="server" href="/providers/hosting-models">
+    Where your skills run in production.
+  </Card>
+  <Card title="ixo-agent-skills" icon="github" href="https://github.com/ixoworld/ixo-agent-skills">
+    The repository.
+  </Card>
+  <Card title="qiforge" icon="github" href="https://github.com/ixoworld/qiforge">
+    The agentic-oracle framework.
+  </Card>
+</Columns>

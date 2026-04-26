@@ -1,0 +1,73 @@
+---
+title: "Oracles and agents"
+description: "AI-powered services that act on your behalf — under your control, with verifiable outcomes."
+icon: "robot"
+---
+
+Oracles and agents are AI-powered services published to the digihub.li marketplace. They handle specialist tasks on your behalf — drafting documents, generating reports, posting to social media, matching opportunities — while operating under the platform's trust and governance rules.
+
+## What's an oracle
+
+In the IXO model, an **oracle** is a service that produces signed, verifiable outputs based on inputs you provide. Oracles can be human-driven, fully automated, or AI-augmented. The key property is that an oracle's results are traceable: you can prove what was input, what was produced, and which version of the oracle ran.
+
+## What's an agent
+
+An **agent** is an oracle that takes action — sends messages, posts content, makes payments — based on a task and your authorisation. Agents on digihub.li act inside well-defined boundaries: they work on what you ask, on the systems you connect, with credentials you grant.
+
+## Live and developing services
+
+The marketplace catalogue evolves. Examples currently available or in development include:
+
+| Service | What it does | Status |
+| :-- | :-- | :-- |
+| **Companion** | Default platform guide and assistant | Live |
+| **Minerva** | Sovereign knowledge custodian — research and reference | Live |
+| **Domain Creator** | Guided creation of new Domains and Spaces | DevNet |
+| **Agent Procurement** | Engagement, escrow, and automated payments for agent work | Live |
+| **Digital Maturity Assessment Agent** | Guided DMA workflow and report management | Live (basic) |
+| **Grant-writing agent** | Drafts grant applications using your Domain's data | In development |
+| **Social-media workflows** | Drafts and schedules posts across connected platforms | In development |
+| **Report generation** | Industry-specific report templates with data from your Domain | In development |
+| **Matching service** | Smart matching of members and services across the ecosystem | Scoping |
+| **Oracle Creator** | Build your own oracle without writing code | In development |
+| **Agent Skills Creator** | Add skills to agents — image generation, post writing, etc. | In development |
+
+The live, current list is on the [marketplace](https://digihub.impacts.exchange/marketplace).
+
+## How you use an oracle
+
+1. **Find the service** in the marketplace.
+2. **Enable it** for your account or your Domain. Some services require credentials (KYC, compliance) before they can run.
+3. **Configure scope** — connected systems, available data, spending limits.
+4. **Run a task.** The oracle reads inputs from your Domain or Vault, executes, and writes the output back.
+5. **Review and approve** any actions that affect outside systems (a post being published, a payment being made).
+
+## Connecting an agent to external systems
+
+Some agents need access to external accounts (for example, a social-media agent needs to post to your X or LinkedIn account). Connection happens through OAuth or developer-console flows on the target system. Credentials are stored in your Vault and used by the agent only for the actions you authorise.
+
+## Verifiability
+
+Every oracle run produces a signed record:
+
+- Inputs (or hashes of them, if private).
+- The oracle version and configuration.
+- Outputs.
+- Authorising member.
+
+This record is part of the [IXO Graph](https://docs.ixo.world/articles/ixo-graph) — a counterparty can verify what an agent did on your behalf without trusting digihub.li.
+
+## Procurement and payment
+
+The **Agent Procurement** service handles engagement, escrow, and automated payments for paid agent work. You set a budget, the agent executes against it, and settlement happens automatically when delivery is confirmed. See [Procurement and payments](/providers/procurement-and-payments) for the provider-side view.
+
+## Related
+
+<Columns cols={2}>
+  <Card title="Credentials" icon="badge-check" href="/members/credentials">
+    The credentials some oracles produce or require.
+  </Card>
+  <Card title="Building agents (for providers)" icon="hammer" href="/providers/agent-skills">
+    The other side of the marketplace — how oracles get built.
+  </Card>
+</Columns>
